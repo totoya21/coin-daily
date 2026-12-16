@@ -1,17 +1,17 @@
 {
- "run_at": "2026-12-16 04:46 KST",
+ "run_at": "2026-12-16 20:52 KST",
  "indicators": [
   {
    "group": "A.매크로",
    "key": "nasdaq",
    "name": "나스닥 종합지수",
-   "value": 23318.457,
-   "prev": 23308.75,
+   "value": 23308.75,
+   "prev": 23587.961,
    "unit": "pt",
    "source": "Yahoo Finance",
    "api_url": "yfinance:^IXIC",
    "view_url": "https://finance.yahoo.com/quote/%5EIXIC",
-   "data_as_of": "2026-12-15",
+   "data_as_of": "2026-12-14",
    "status": "ok",
    "note": ""
   },
@@ -19,13 +19,13 @@
    "group": "A.매크로",
    "key": "nasdaq_5d_pct",
    "name": "나스닥 5거래일 변화율",
-   "value": -2.95,
-   "prev": "0.04",
+   "value": -2.17,
+   "prev": "-2.95",
    "unit": "%",
    "source": "Yahoo Finance",
    "api_url": "yfinance:^IXIC",
    "view_url": "https://finance.yahoo.com/quote/%5EIXIC",
-   "data_as_of": "2026-12-15",
+   "data_as_of": "2026-12-14",
    "status": "ok",
    "note": ""
   },
@@ -33,13 +33,13 @@
    "group": "A.매크로",
    "key": "nasdaq_ma50",
    "name": "나스닥 50일 이평",
-   "value": 25223.74,
-   "prev": "25317.46",
+   "value": 25306.92,
+   "prev": "25223.74",
    "unit": "pt",
    "source": "Yahoo Finance",
    "api_url": "yfinance:^IXIC",
    "view_url": "https://finance.yahoo.com/quote/%5EIXIC",
-   "data_as_of": "2026-12-15",
+   "data_as_of": "2026-12-14",
    "status": "ok",
    "note": "종가가 이평 위면 추세 양호"
   },
@@ -47,13 +47,13 @@
    "group": "A.매크로",
    "key": "dxy",
    "name": "달러인덱스(DXY)",
-   "value": 105.747,
+   "value": 106.333,
    "prev": 105.92,
    "unit": "pt",
    "source": "Yahoo Finance",
    "api_url": "yfinance:DX-Y.NYB",
    "view_url": "https://finance.yahoo.com/quote/DX-Y.NYB",
-   "data_as_of": "2026-12-15",
+   "data_as_of": "2026-12-16",
    "status": "ok",
    "note": ""
   },
@@ -61,13 +61,13 @@
    "group": "A.매크로",
    "key": "dxy_20d_pct",
    "name": "DXY 20거래일 변화율",
-   "value": 2.12,
-   "prev": "2.27",
+   "value": 2.69,
+   "prev": "2.12",
    "unit": "%",
    "source": "Yahoo Finance",
    "api_url": "yfinance:DX-Y.NYB",
    "view_url": "https://finance.yahoo.com/quote/DX-Y.NYB",
-   "data_as_of": "2026-12-15",
+   "data_as_of": "2026-12-16",
    "status": "ok",
    "note": ""
   },
@@ -75,13 +75,13 @@
    "group": "A.매크로",
    "key": "usdjpy",
    "name": "USD/JPY",
-   "value": 161.773,
-   "prev": 161.41,
+   "value": 161.998,
+   "prev": 161.762,
    "unit": "엔",
    "source": "Yahoo Finance",
    "api_url": "yfinance:JPY=X",
    "view_url": "https://finance.yahoo.com/quote/JPY%3DX",
-   "data_as_of": "2026-12-15",
+   "data_as_of": "2026-12-16",
    "status": "ok",
    "note": ""
   },
@@ -89,13 +89,13 @@
    "group": "A.매크로",
    "key": "usdjpy_5d_pct",
    "name": "USD/JPY 5거래일 변화율",
-   "value": 0.9,
-   "prev": "0.67",
+   "value": 0.79,
+   "prev": "0.9",
    "unit": "%",
    "source": "Yahoo Finance",
    "api_url": "yfinance:JPY=X",
    "view_url": "https://finance.yahoo.com/quote/JPY%3DX",
-   "data_as_of": "2026-12-15",
+   "data_as_of": "2026-12-16",
    "status": "ok",
    "note": ""
   },
@@ -165,7 +165,7 @@
    "source": "FRED",
    "api_url": "",
    "view_url": "https://fred.stlouisfed.org/",
-   "data_as_of": "2026-12-15",
+   "data_as_of": "2026-12-16",
    "status": "ok",
    "note": "최근 발표 지표 중 전년비 둔화 +1 / 재가속 −1의 합"
   },
@@ -173,13 +173,13 @@
    "group": "C.파생·가격",
    "key": "btc_close",
    "name": "BTC 일봉 종가",
-   "value": 45702.56,
-   "prev": 47568.4,
+   "value": 44237.8,
+   "prev": 45702.56,
    "unit": "USD",
    "source": "Coinbase 현물",
    "api_url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400",
    "view_url": "https://www.coinbase.com/price/bitcoin",
-   "data_as_of": "2026-12-14",
+   "data_as_of": "2026-12-15",
    "status": "ok",
    "note": ""
   },
@@ -187,13 +187,13 @@
    "group": "C.파생·가격",
    "key": "rsi14",
    "name": "RSI(14, 일봉)",
-   "value": 29.57,
-   "prev": 32.21,
+   "value": 27.66,
+   "prev": 29.57,
    "unit": "",
    "source": "Coinbase 현물",
    "api_url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400",
    "view_url": "https://www.coinbase.com/price/bitcoin",
-   "data_as_of": "2026-12-14",
+   "data_as_of": "2026-12-15",
    "status": "ok",
    "note": "70↑ 과매수 / 30↓ 과매도"
   },
@@ -201,13 +201,13 @@
    "group": "C.파생·가격",
    "key": "price_7d_pct",
    "name": "BTC 7일 가격 변화율",
-   "value": -3.58,
-   "prev": "2.54",
+   "value": -6.44,
+   "prev": "-3.58",
    "unit": "%",
    "source": "Coinbase 현물",
    "api_url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400",
    "view_url": "https://www.coinbase.com/price/bitcoin",
-   "data_as_of": "2026-12-14",
+   "data_as_of": "2026-12-15",
    "status": "ok",
    "note": ""
   },
@@ -229,8 +229,8 @@
    "group": "C.파생·가격",
    "key": "oi_7d_pct",
    "name": "OI 7일 변화율",
-   "value": -10.74,
-   "prev": "-1.53",
+   "value": -10.48,
+   "prev": "-10.74",
    "unit": "%",
    "source": "OKX 선물",
    "api_url": "https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-volume?ccy=BTC&period=1D",
@@ -243,7 +243,7 @@
    "group": "C.파생·가격",
    "key": "ls_account",
    "name": "롱/숏 계정비율",
-   "value": 2.46,
+   "value": 2.71,
    "prev": 2.31,
    "unit": "배",
    "source": "OKX 선물",
@@ -257,8 +257,8 @@
    "group": "C.파생·가격",
    "key": "ls_account_pct",
    "name": "롱/숏 계정비율 분포 위치",
-   "value": 53.3,
-   "prev": "36.7",
+   "value": 63.3,
+   "prev": "53.3",
    "unit": "백분위",
    "source": "OKX 선물",
    "api_url": "https://www.okx.com/api/v5/rubik/stat/contracts/long-short-account-ratio?ccy=BTC&period=1D",
@@ -271,13 +271,13 @@
    "group": "C.파생·가격",
    "key": "funding",
    "name": "펀딩비(최근 1회)",
-   "value": 0.0036,
-   "prev": 0.0063,
+   "value": -0.0009,
+   "prev": 0.0064,
    "unit": "%",
    "source": "OKX 선물",
    "api_url": "https://www.okx.com/api/v5/public/funding-rate-history?instId=BTC-USDT-SWAP&limit=6",
    "view_url": "https://www.okx.com/trade-swap/btc-usdt-swap",
-   "data_as_of": "2026-12-15 16:00 UTC",
+   "data_as_of": "2026-12-16 08:00 UTC",
    "status": "ok",
    "note": "0.05%↑ 과열"
   },
@@ -285,13 +285,13 @@
    "group": "C.파생·가격",
    "key": "funding_avg3",
    "name": "펀딩비 최근 3회 평균",
-   "value": 0.0037,
-   "prev": "-0.0028",
+   "value": 0.003,
+   "prev": "0.0037",
    "unit": "%",
    "source": "OKX 선물",
    "api_url": "https://www.okx.com/api/v5/public/funding-rate-history?instId=BTC-USDT-SWAP&limit=6",
    "view_url": "https://www.okx.com/trade-swap/btc-usdt-swap",
-   "data_as_of": "2026-12-15 16:00 UTC",
+   "data_as_of": "2026-12-16 08:00 UTC",
    "status": "ok",
    "note": ""
   },
@@ -299,13 +299,13 @@
    "group": "C.파생·가격",
    "key": "dvol",
    "name": "DVOL(BTC 내재변동성)",
-   "value": 69.84,
-   "prev": 65.84,
+   "value": 74.85,
+   "prev": 71.64,
    "unit": "",
    "source": "Deribit",
-   "api_url": "https://www.deribit.com/api/v2/public/get_volatility_index_data?currency=BTC&start_timestamp=1797104777973&end_timestamp=1797363977973&resolution=3600",
+   "api_url": "https://www.deribit.com/api/v2/public/get_volatility_index_data?currency=BTC&start_timestamp=1797162776984&end_timestamp=1797421976984&resolution=3600",
    "view_url": "https://www.deribit.com/statistics/BTC/volatility-index",
-   "data_as_of": "2026-12-15 19:00 UTC",
+   "data_as_of": "2026-12-16 11:00 UTC",
    "status": "ok",
    "note": ""
   },
@@ -321,19 +321,19 @@
    "view_url": "https://www.deribit.com/options/BTC",
    "data_as_of": "",
    "status": "fail",
-   "note": "429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker?instrument_name=BTC-1JAN27-41000-C"
+   "note": "429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker?instrument_name=BTC-29JAN27-38000-C"
   },
   {
    "group": "B.자금흐름",
    "key": "usdt_d",
    "name": "테더 도미넌스",
-   "value": 10.05,
-   "prev": "9.832",
+   "value": 10.297,
+   "prev": "10.05",
    "unit": "%",
    "source": "CoinGecko",
    "api_url": "https://api.coingecko.com/api/v3/global",
    "view_url": "https://www.coingecko.com/en/global-charts",
-   "data_as_of": "2026-12-15 19:39 UTC",
+   "data_as_of": "2026-12-16 11:43 UTC",
    "status": "ok",
    "note": "상승=위험회피 / TradingView USDT.D와 계산 방식 다름"
   },
@@ -341,13 +341,13 @@
    "group": "B.자금흐름",
    "key": "total_mcap",
    "name": "전체 시가총액(TOTAL)",
-   "value": 1.7046,
-   "prev": "1.7407",
+   "value": 1.6657,
+   "prev": "1.7046",
    "unit": "조$",
    "source": "CoinGecko",
    "api_url": "https://api.coingecko.com/api/v3/global",
    "view_url": "https://www.coingecko.com/en/global-charts",
-   "data_as_of": "2026-12-15 19:39 UTC",
+   "data_as_of": "2026-12-16 11:43 UTC",
    "status": "ok",
    "note": ""
   },
@@ -355,27 +355,27 @@
    "group": "B.자금흐름",
    "key": "etf_total",
    "name": "BTC 현물 ETF 순유입(전체)",
-   "value": -197.2,
-   "prev": -41.1,
+   "value": -250.8,
+   "prev": -293.1,
    "unit": "백만$",
    "source": "TFTC (SoSoValue·Farside 집계)",
    "api_url": "https://www.tftc.io/bitcoin-etf-flows/data.json",
    "view_url": "https://www.tftc.io/bitcoin-etf-flows",
-   "data_as_of": "2026-12-11",
+   "data_as_of": "2026-12-15",
    "status": "ok",
-   "note": "2거래일 연속 순유출 / 집계 기준일 2026-12-11"
+   "note": "4거래일 연속 순유출 / 집계 기준일 2026-12-15"
   },
   {
    "group": "B.자금흐름",
    "key": "etf_ibit",
    "name": "IBIT(블랙록) 순유입",
-   "value": -75.8,
-   "prev": 40.8,
+   "value": -140.7,
+   "prev": -153.9,
    "unit": "백만$",
    "source": "TFTC (SoSoValue·Farside 집계)",
    "api_url": "https://www.tftc.io/bitcoin-etf-flows/data.json",
    "view_url": "https://www.tftc.io/bitcoin-etf-flows",
-   "data_as_of": "2026-12-11",
+   "data_as_of": "2026-12-15",
    "status": "ok",
    "note": ""
   },
@@ -383,13 +383,13 @@
    "group": "B.자금흐름",
    "key": "etf_5d_sum",
    "name": "ETF 5거래일 순유입 합계",
-   "value": 570.9,
+   "value": -605.0,
    "prev": "570.9",
    "unit": "백만$",
    "source": "TFTC (SoSoValue·Farside 집계)",
    "api_url": "https://www.tftc.io/bitcoin-etf-flows/data.json",
    "view_url": "https://www.tftc.io/bitcoin-etf-flows",
-   "data_as_of": "2026-12-11",
+   "data_as_of": "2026-12-15",
    "status": "ok",
    "note": ""
   },
@@ -397,13 +397,13 @@
    "group": "B.자금흐름",
    "key": "etf_streak",
    "name": "ETF 연속일수(+유입/−유출)",
-   "value": -2,
+   "value": -4,
    "prev": "-2",
    "unit": "일",
    "source": "TFTC (SoSoValue·Farside 집계)",
    "api_url": "https://www.tftc.io/bitcoin-etf-flows/data.json",
    "view_url": "https://www.tftc.io/bitcoin-etf-flows",
-   "data_as_of": "2026-12-11",
+   "data_as_of": "2026-12-15",
    "status": "ok",
    "note": ""
   },
@@ -411,13 +411,13 @@
    "group": "D.온체인",
    "key": "mvrv_z",
    "name": "MVRV Z-Score",
-   "value": -0.1283,
-   "prev": "-0.135",
+   "value": -0.031,
+   "prev": "-0.1283",
    "unit": "",
    "source": "BGeometrics",
    "api_url": "https://bitcoin-data.com/v1/mvrv-zscore/last",
    "view_url": "https://charts.bgeometrics.com/",
-   "data_as_of": "2026-12-08",
+   "data_as_of": "2026-12-09",
    "status": "ok",
    "note": "0 이하 역사적 매수구간 / 7 이상 과열"
   },
@@ -425,13 +425,13 @@
    "group": "D.온체인",
    "key": "sth_mvrv",
    "name": "단기보유자 MVRV",
-   "value": 0.7402,
-   "prev": "0.7342",
+   "value": 0.7897,
+   "prev": "0.7402",
    "unit": "",
    "source": "BGeometrics",
    "api_url": "https://bitcoin-data.com/v1/sth-mvrv/last",
    "view_url": "https://charts.bgeometrics.com/",
-   "data_as_of": "2026-12-08",
+   "data_as_of": "2026-12-09",
    "status": "ok",
    "note": ""
   },
@@ -439,27 +439,27 @@
    "group": "D.온체인",
    "key": "sth_rp",
    "name": "단기보유자 실현가(STH-RP)",
-   "value": 61664.0,
-   "prev": "64917.0",
+   "value": 56127.0,
+   "prev": "61664.0",
    "unit": "$",
    "source": "BGeometrics",
    "api_url": "https://bitcoin-data.com/v1/sth-mvrv/last",
    "view_url": "https://charts.bgeometrics.com/",
-   "data_as_of": "2026-12-08",
+   "data_as_of": "2026-12-09",
    "status": "ok",
-   "note": "가격 ÷ STH-MVRV로 계산 (가격 45644.0$). 가격이 위면 강세 유지"
+   "note": "가격 ÷ STH-MVRV로 계산 (가격 44323.0$). 가격이 위면 강세 유지"
   },
   {
    "group": "D.온체인",
    "key": "ex_in_btc",
    "name": "거래소 BTC 유입",
-   "value": 27174.3,
-   "prev": 7497.9,
+   "value": 62880.0,
+   "prev": 27174.3,
    "unit": "BTC",
    "source": "Coin Metrics 커뮤니티",
    "api_url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=FlowInExNtv&frequency=1d&page_size=130&paging_from=end",
    "view_url": "https://charts.coinmetrics.io/crypto-data/",
-   "data_as_of": "2026-12-14",
+   "data_as_of": "2026-12-15",
    "status": "ok",
    "note": ""
   },
@@ -467,13 +467,13 @@
    "group": "D.온체인",
    "key": "ex_out_btc",
    "name": "거래소 BTC 유출",
-   "value": 34869.8,
-   "prev": 9699.7,
+   "value": 65579.2,
+   "prev": 34869.8,
    "unit": "BTC",
    "source": "Coin Metrics 커뮤니티",
    "api_url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=FlowOutExNtv&frequency=1d&page_size=130&paging_from=end",
    "view_url": "https://charts.coinmetrics.io/crypto-data/",
-   "data_as_of": "2026-12-14",
+   "data_as_of": "2026-12-15",
    "status": "ok",
    "note": ""
   },
@@ -481,13 +481,13 @@
    "group": "D.온체인",
    "key": "ex_net_7d",
    "name": "거래소 순유입 7일 합",
-   "value": -333163.5,
-   "prev": "-335823.5",
+   "value": -339164.4,
+   "prev": "-333163.5",
    "unit": "BTC",
    "source": "Coin Metrics 커뮤니티",
    "api_url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=FlowInExUSD&frequency=1d&page_size=130&paging_from=end",
    "view_url": "https://charts.coinmetrics.io/crypto-data/",
-   "data_as_of": "2026-12-14",
+   "data_as_of": "2026-12-15",
    "status": "ok",
    "note": ""
   },
@@ -495,13 +495,13 @@
    "group": "D.온체인",
    "key": "ex_net_7d_pct",
    "name": "거래소 순유입 7일 합 분포 위치",
-   "value": 4.4,
-   "prev": "3.3",
+   "value": 2.2,
+   "prev": "4.4",
    "unit": "백분위",
    "source": "Coin Metrics 커뮤니티",
    "api_url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=FlowInExUSD&frequency=1d&page_size=130&paging_from=end",
    "view_url": "https://charts.coinmetrics.io/crypto-data/",
-   "data_as_of": "2026-12-14",
+   "data_as_of": "2026-12-15",
    "status": "ok",
    "note": "최근 90일 분포 기준. 높을수록 매도 압력"
   },
@@ -509,13 +509,13 @@
    "group": "D.온체인",
    "key": "ex_net_btc",
    "name": "거래소 BTC 순유입",
-   "value": -7695.4,
-   "prev": "-2201.8",
+   "value": -2699.3,
+   "prev": "-7695.4",
    "unit": "BTC",
    "source": "Coin Metrics 커뮤니티",
    "api_url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=FlowInExNtv&frequency=1d&page_size=130&paging_from=end",
    "view_url": "https://charts.coinmetrics.io/crypto-data/",
-   "data_as_of": "2026-12-14",
+   "data_as_of": "2026-12-15",
    "status": "ok",
    "note": "양수=매도 압력 / 음수=축적"
   },
@@ -523,13 +523,13 @@
    "group": "D.온체인",
    "key": "ex_supply_30d_pct",
    "name": "거래소 보유량 30일 변화율",
-   "value": -9.35,
-   "prev": "-9.18",
+   "value": -9.03,
+   "prev": "-9.35",
    "unit": "%",
    "source": "Coin Metrics 커뮤니티",
    "api_url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=SplyExNtv&frequency=1d&page_size=130&paging_from=end",
    "view_url": "https://charts.coinmetrics.io/crypto-data/",
-   "data_as_of": "2026-12-14",
+   "data_as_of": "2026-12-15",
    "status": "ok",
    "note": ""
   },
@@ -537,13 +537,13 @@
    "group": "D.온체인",
    "key": "ex_supply",
    "name": "거래소 BTC 보유량",
-   "value": 2466403.0,
-   "prev": 2473795.0,
+   "value": 2464230.0,
+   "prev": 2466403.0,
    "unit": "BTC",
    "source": "Coin Metrics 커뮤니티",
    "api_url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=SplyExNtv&frequency=1d&page_size=130&paging_from=end",
    "view_url": "https://charts.coinmetrics.io/crypto-data/",
-   "data_as_of": "2026-12-14",
+   "data_as_of": "2026-12-15",
    "status": "ok",
    "note": ""
   },
@@ -587,7 +587,7 @@
    "view_url": "",
    "data_as_of": "2026-12-16",
    "status": "ok",
-   "note": "MVRV Z -0.13"
+   "note": "MVRV Z -0.03"
   },
   {
    "group": "Z.점수",
@@ -601,13 +601,13 @@
    "view_url": "",
    "data_as_of": "2026-12-16",
    "status": "ok",
-   "note": "가격÷STH-RP 0.740"
+   "note": "가격÷STH-RP 0.790"
   },
   {
    "group": "Z.점수",
    "key": "score_ind_etf",
    "name": "점수: 현물 ETF 순유입",
-   "value": 1,
+   "value": -2,
    "prev": null,
    "unit": "",
    "source": "점수 계산(coin_daily)",
@@ -615,7 +615,7 @@
    "view_url": "",
    "data_as_of": "2026-12-16",
    "status": "ok",
-   "note": "5일 합 +571백만$"
+   "note": "4거래일 연속 순유출"
   },
   {
    "group": "Z.점수",
@@ -629,7 +629,7 @@
    "view_url": "",
    "data_as_of": "2026-12-16",
    "status": "ok",
-   "note": "7일 순유입 분포 4백분위"
+   "note": "7일 순유입 분포 2백분위"
   },
   {
    "group": "Z.점수",
@@ -643,7 +643,7 @@
    "view_url": "",
    "data_as_of": "2026-12-16",
    "status": "ok",
-   "note": "30일 -9.35% (±0.5% 미만은 0점)"
+   "note": "30일 -9.03% (±0.5% 미만은 0점)"
   },
   {
    "group": "Z.점수",
@@ -663,7 +663,7 @@
    "group": "Z.점수",
    "key": "score_ind_usdt_d",
    "name": "점수: 테더 도미넌스(7일)",
-   "value": 0,
+   "value": -1,
    "prev": null,
    "unit": "",
    "source": "점수 계산(coin_daily)",
@@ -671,7 +671,7 @@
    "view_url": "",
    "data_as_of": "2026-12-16",
    "status": "ok",
-   "note": "7일 +2.5% (±3% 미만은 0점)"
+   "note": "7일 +5.0% (±3% 미만은 0점)"
   },
   {
    "group": "Z.점수",
@@ -685,7 +685,7 @@
    "view_url": "",
    "data_as_of": "2026-12-16",
    "status": "ok",
-   "note": "3회 평균 0.0037%"
+   "note": "3회 평균 0.0030%"
   },
   {
    "group": "Z.점수",
@@ -699,7 +699,7 @@
    "view_url": "",
    "data_as_of": "2026-12-16",
    "status": "ok",
-   "note": "RSI 29.6"
+   "note": "RSI 27.7"
   },
   {
    "group": "Z.점수",
@@ -713,7 +713,7 @@
    "view_url": "",
    "data_as_of": "2026-12-16",
    "status": "ok",
-   "note": "롱/숏 분포 53백분위"
+   "note": "롱/숏 분포 63백분위"
   },
   {
    "group": "Z.점수",
@@ -727,7 +727,7 @@
    "view_url": "",
    "data_as_of": "2026-12-16",
    "status": "ok",
-   "note": "OI 7일 -10.7%, 가격 -3.6% (레버리지 정리)"
+   "note": "OI 7일 -10.5%, 가격 -6.4% (레버리지 정리)"
   },
   {
    "group": "Z.점수",
@@ -769,7 +769,7 @@
    "view_url": "",
    "data_as_of": "2026-12-16",
    "status": "ok",
-   "note": "105.75, 20일 +2.1% (상승)"
+   "note": "106.33, 20일 +2.7% (상승)"
   },
   {
    "group": "Z.점수",
@@ -783,7 +783,7 @@
    "view_url": "",
    "data_as_of": "2026-12-16",
    "status": "ok",
-   "note": "161.77"
+   "note": "162.00"
   },
   {
    "group": "Z.점수",
@@ -831,7 +831,7 @@
    "group": "Z.점수",
    "key": "score_group_수급",
    "name": "그룹 점수: 수급",
-   "value": 50.0,
+   "value": 0.0,
    "prev": null,
    "unit": "",
    "source": "점수 계산(coin_daily)",
@@ -873,7 +873,7 @@
    "group": "Z.점수",
    "key": "score_total",
    "name": "총점",
-   "value": 49.4,
+   "value": 34.4,
    "prev": null,
    "unit": "",
    "source": "점수 계산(coin_daily)",
@@ -887,7 +887,7 @@
    "group": "Z.점수",
    "key": "score_avg3",
    "name": "3일 평균 총점",
-   "value": 49.4,
+   "value": 44.4,
    "prev": null,
    "unit": "",
    "source": "점수 계산(coin_daily)",
@@ -957,69 +957,183 @@
  "news": [
   {
    "source": "블록미디어",
-   "title": "앤트로픽, 호주 데이터센터 19억달러 계약⋯장중 7% 가까이 상승",
-   "link": "https://www.blockmedia.co.kr/archives/1179535?utm_source=general&utm_medium=rss",
-   "time": "12-16 04:43"
+   "title": "비트코인 88만개 ‘양자 위험’ 줄었다…”개인키 한 개 뚫으려면 279조년 걸려”",
+   "link": "https://www.blockmedia.co.kr/archives/1179749?utm_source=general&utm_medium=rss",
+   "time": "12-16 20:30"
   },
   {
    "source": "블록미디어",
-   "title": "JP모건, 마이크로소프트 목표가 625달러 유지⋯47% 상승 여력",
-   "link": "https://www.blockmedia.co.kr/archives/1179525?utm_source=general&utm_medium=rss",
-   "time": "12-16 04:28"
+   "title": "비트코인 신규 투자자 줄줄이 ‘손실’…ETF 42%·MSTR 39% 평가손실",
+   "link": "https://www.blockmedia.co.kr/archives/1179694?utm_source=general&utm_medium=rss",
+   "time": "12-16 19:30"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
+   "link": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "12-16 19:26"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+   "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "12-16 19:05"
   },
   {
    "source": "블록미디어",
-   "title": "윌리엄스 뉴욕 연은 “내년 추가 긴축 필요할 듯”⋯물가 2%는 2029년",
-   "link": "https://www.blockmedia.co.kr/archives/1179519?utm_source=general&utm_medium=rss",
-   "time": "12-16 04:17"
+   "title": "[퇴근길시황] 코스피 5000선 사수⋯비트코인 4.4만달러 반등·ETF 나흘간 1조원 이탈",
+   "link": "https://www.blockmedia.co.kr/archives/1179888?utm_source=general&utm_medium=rss",
+   "time": "12-16 18:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+   "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "12-16 17:43"
   },
   {
    "source": "블록미디어",
-   "title": "워런 상원 “트럼프 코인업체에 은행 특혜”… OCC 청장 추궁",
-   "link": "https://www.blockmedia.co.kr/archives/1179517?utm_source=general&utm_medium=rss",
-   "time": "12-16 04:15"
+   "title": "중국 연구자, 일반 컴퓨터로 타원곡선 이산로그 문제 푸는 알고리즘 제시",
+   "link": "https://www.blockmedia.co.kr/archives/1179771?utm_source=general&utm_medium=rss",
+   "time": "12-16 17:30"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+   "link": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "12-16 17:07"
   },
   {
    "source": "블록미디어",
-   "title": "제미니, 5000만달러 수익상품 상환에 비트코인 매각 가능성",
-   "link": "https://www.blockmedia.co.kr/archives/1179496?utm_source=general&utm_medium=rss",
-   "time": "12-16 04:12"
+   "title": "JP모건 “마이크로소프트 24% 급락은 과도…지금은 저가 매수 기회”",
+   "link": "https://www.blockmedia.co.kr/archives/1179836?utm_source=general&utm_medium=rss",
+   "time": "12-16 17:01"
+  },
+  {
+   "source": "블록미디어",
+   "title": "비트코인 옵션 41% 크리스마스 만기…4만5000달러선에 포지션 집중",
+   "link": "https://www.blockmedia.co.kr/archives/1179849?utm_source=general&utm_medium=rss",
+   "time": "12-16 17:01"
+  },
+  {
+   "source": "블록미디어",
+   "title": "한은, 세종 이전 거론에 ‘반발’…신현송 “중앙은행은 금융 중심지에 있어야”",
+   "link": "https://www.blockmedia.co.kr/archives/1179863?utm_source=general&utm_medium=rss",
+   "time": "12-16 16:38"
+  },
+  {
+   "source": "블록미디어",
+   "title": "연 12% 고배당 끄려다 주주 등골 휜다… 스트래티지, 보통주 찍어 우선주 소각",
+   "link": "https://www.blockmedia.co.kr/archives/1179822?utm_source=general&utm_medium=rss",
+   "time": "12-16 16:23"
+  },
+  {
+   "source": "블록미디어",
+   "title": "비트코인 60.7%가 ‘손실 늪’…K33 “2015년 이후 최악의 약세 신호”",
+   "link": "https://www.blockmedia.co.kr/archives/1179820?utm_source=general&utm_medium=rss",
+   "time": "12-16 16:00"
+  },
+  {
+   "source": "블록미디어",
+   "title": "[마감시황] 코스피, 2%대 하락 딛고 반등…반도체주 강세에 5000선 회복",
+   "link": "https://www.blockmedia.co.kr/archives/1179830?utm_source=general&utm_medium=rss",
+   "time": "12-16 15:39"
+  },
+  {
+   "source": "The Block",
+   "title": "Ark Invest buys Coinbase and Circle shares as both hit fresh 52-week lows",
+   "link": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746",
+   "time": "12-16 15:34"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "12-16 14:54"
+  },
+  {
+   "source": "The Block",
+   "title": "Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI’s bank charter, and more",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704",
+   "time": "12-16 14:40"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
+   "link": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "12-16 13:32"
+  },
+  {
+   "source": "The Block",
+   "title": "US court schedules Jan. 8 oral ruling on Tornado Cash developer Roman Storm’s motion for acquittal",
+   "link": "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725",
+   "time": "12-16 13:23"
+  },
+  {
+   "source": "The Block",
+   "title": "Kalshi agrees to pay $150,000 to settle Michigan contempt motion as sports betting lawsuit continues",
+   "link": "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716",
+   "time": "12-16 12:49"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
+   "link": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "12-16 12:29"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
+   "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "12-16 10:55"
+  },
+  {
+   "source": "The Block",
+   "title": "The quantum sell-off and what’s next for crypto liquid funds",
+   "link": "https://www.theblock.co/newsletters/the-funding/2026-12-15-quantum-sell-off-whats-next-for-crypto-liquid-funds-455072",
+   "time": "12-16 10:25"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
+   "link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "12-16 07:02"
+  },
+  {
+   "source": "The Block",
+   "title": "DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar",
+   "link": "https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701",
+   "time": "12-16 06:56"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "WisdomTree secures SEC relief for tokenized ETF shares",
+   "link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "12-16 06:47"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
+   "link": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "12-16 06:10"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bank of England lays out final terms for sterling stablecoins",
+   "link": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "12-16 05:44"
+  },
+  {
+   "source": "The Block",
+   "title": "Senators press OCC over World Liberty Financial bank charter after WLFI token fall",
+   "link": "https://www.theblock.co/news/regulation/2026-12-15-senators-press-occ-over-world-liberty-financial-bank-charter-after-wlfi-token-fall-455693",
+   "time": "12-16 05:21"
   },
   {
    "source": "Cointelegraph",
    "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
    "link": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "12-16 04:10"
-  },
-  {
-   "source": "블록미디어",
-   "title": "올해 디지털자산 범죄 피해 96억달러⋯바이낸스가 3분의 2",
-   "link": "https://www.blockmedia.co.kr/archives/1179486?utm_source=general&utm_medium=rss",
-   "time": "12-16 04:10"
-  },
-  {
-   "source": "블록미디어",
-   "title": "브라질·캐나다·멕시코, ‘3국 협의체’ 추진…미 압박 공동 대응-블룸버그",
-   "link": "https://www.blockmedia.co.kr/archives/1179469?utm_source=general&utm_medium=rss",
-   "time": "12-16 04:07"
-  },
-  {
-   "source": "블록미디어",
-   "title": "앤트로픽, 생명과학 AI에 힘 싣는다⋯CEO가 매일 회의 참석",
-   "link": "https://www.blockmedia.co.kr/archives/1179461?utm_source=general&utm_medium=rss",
-   "time": "12-16 04:05"
-  },
-  {
-   "source": "블록미디어",
-   "title": "스트래티지, STRC 과다 발행 인정⋯37억달러어치 재매입",
-   "link": "https://www.blockmedia.co.kr/archives/1179459?utm_source=general&utm_medium=rss",
-   "time": "12-16 04:03"
-  },
-  {
-   "source": "블록미디어",
-   "title": "엔비디아, 중국행 AI 칩 4종 출하 중단-로이터",
-   "link": "https://www.blockmedia.co.kr/archives/1179445?utm_source=general&utm_medium=rss",
-   "time": "12-16 04:01"
   },
   {
    "source": "Cointelegraph",
@@ -1074,12 +1188,6 @@
    "title": "Ledger details randomness flaw affecting some Bitcoin Taproot users and multiple wallet apps in postmortem",
    "link": "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465",
    "time": "12-15 22:59"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "12-15 22:46"
   },
   {
    "source": "The Block",
